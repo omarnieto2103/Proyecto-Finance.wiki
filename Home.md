@@ -18,14 +18,6 @@ La aplicación permite registrar operaciones de compra y venta de acciones, CDT,
 | `ui/componentes_graficos.py` | Paletas de color y estilos visuales. |
 | `ui/notificaciones.py` | Toasts flotantes para feedback al usuario. |
 
-## Metodología de cálculo
-
-- **Rentabilidad acumulada:** `(Valor_actual + Ingresos − Costos − Valor_invertido) / Valor_invertido × 100`
-- **Rentabilidad E.A.:** `((1 + r)^(365/días) − 1) × 100`
-- **Valoración de CDT:** `Monto × (1 + Tasa_EA)^(Días/360)` con retención del 7% sobre intereses.
-- **Dividendos netos:** `Cantidad × Dividendo_por_acción × (1 − 0.04)`.
-- **Costo promedio ponderado:** `(Costo_previo + Compra_nueva) / (Cantidad_previa + Cantidad_nueva)`.
-
 ## Instalación
 
 ```bash
@@ -35,3 +27,19 @@ python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 python main.py
+```
+
+## Guía de uso
+
+1. Depositar efectivo en la pestaña **Cuenta**.
+2. Abrir un CDT en la pestaña **CDT** con monto, plazo y tasa E.A.
+3. Adquirir bonos o TES en las pestañas correspondientes.
+4. Consultar y operar acciones en la pestaña **Acciones**.
+5. Registrar dividendos en la pestaña **Dividendos**.
+6. Revisar rentabilidad en la pestaña **Rendimiento**.
+7. Simular inversiones históricas en la pestaña **Simulación**.
+
+## Documentación adicional
+
+- [README del repositorio](https://github.com/omarnieto2103/Proyecto-Finance)
+- [Diagrama de clases](../docs/uml/diagrama_clases.puml)
